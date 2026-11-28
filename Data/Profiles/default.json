@@ -1,0 +1,9 @@
+{
+  "enable_sound": true,
+  "sound_volume": 100,
+  "enable_music": true,
+  "music_volume": 100,
+  "enable_footsteps_sound": true,
+  "enable_combat_music": true,
+  "reproduce_sounds_in_background": true
+}
