@@ -8,7 +8,7 @@
   "reproduce_sounds_in_background": true,
   "game_window_position": { "X": 0, "Y": 0 },
   "game_window_full_size": false,
-  "game_window_size": { "X": 1092, "Y": 733 },
+  "game_window_size": { "X": 1092, "Y": 700 },
   "window_client_bounds": { "X": 1366, "Y": 738 },
   "topbar_gump_position": { "X": 1101, "Y": 1 },
   "topbar_gump_is_minimized": true
