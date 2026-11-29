@@ -1,9 +1,9 @@
-﻿{
+{
   "version": "1.0.0",
   "files": {
     "client.exe": { "size": 3616768, "hash": "e24eab9c273fae2ca2b1b5bfcd94b53c3e1dd69e175192637ea7ba223cf42a47" },
     "Cliloc.enu": { "size": 5078062, "hash": "f22c6eec2429c7259ec26be9c9ae5005c8382f54b77367941fdec82266eb1655" },
-    "Cliloc.esp": { "size": 5353454, "hash": "2c335809cba779c694e03d8f26410e16bdeaacfddf53e345bd69d3930f8e4e5b" },
+    "Cliloc.esp": { "size": 5353454, "hash": "30957d9be6d9531e01ef8b8eeb582511d6058a7cfec5888f84694d3ac2ddabb7" },
     "hues.mul": { "size": 265500, "hash": "00ff1f08914f2bd9d09abb5158ac136011f066459420fc639f51d79bc093a793" },
     "Music/Digital/AnvilStrikeInMinoc.mp3": { "size": 1308212, "hash": "1195cf9291a8bdd9fe86b4471c003977762cd77cb86bc2f6a78f20cb7947bd48" },
     "Music/Digital/ASkaranLullaby.mp3": { "size": 2791444, "hash": "b0a873cf09532cb2d8138ef18d70c9cabd6b27f9c373fafd68d663ab01a27ab1" },
@@ -57,6 +57,11 @@
     "Music/Digital/Vesper.mp3": { "size": 1902132, "hash": "5af3659fb6c6a8c34b9a99ae96cb88cddb40bd0c802d8e351e43169897679d65" },
     "Music/Digital/Victory.mp3": { "size": 141896, "hash": "8764c409d8fa966c8f800271c283e961f557ab5ab9dfb0e0c600ad88255b204c" },
     "Music/Digital/Walking.mp3": { "size": 2751215, "hash": "0ca3c37b00e7c4214015848318d6e5cbcc5c066722c70ca3bdc21b666ab68529" },
+    "Music/Digital/dread_horn_area.mp3": { "size": 4803523, "hash": "ec78d21fad8dc3ec3540e9d6e82bd9c4872e609fecb957f68cd5206d33d8dcfc" },
+    "Music/Digital/elf_city_1.mp3": { "size": 12857596, "hash": "230c426261528e39f708fb1edfda9210aca3fdaf6421c8584e12fcc267676b81" },
+    "Music/Digital/grizzle_dungeon.mp3": { "size": 4807702, "hash": "dad8c9c26238a55211c5d67bbedfd3070b2416e18bc505f0dd9bb2906dcbb949" },
+    "Music/Digital/MidnightInYew.mp3": { "size": 1364114, "hash": "bfd5a7e93772f5bbac69d3f22e634cb95a717b3e53771f96ab3420bec49d6c9f" },
+    "Music/Intro.bik": { "size": 30779652, "hash": "240c88c723ec30ca0fc1d131145a2fb6c265f1698139ace8fe9c14d01ec520c4" },
     "Data/Profiles/default.json": { "size": 467, "hash": "13995726296cca7fb66eebce2c7374cfb516db9b0872023f853da2447a3c1d69" }
   }
 }
